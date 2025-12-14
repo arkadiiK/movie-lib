@@ -35,7 +35,7 @@ Developed as a coursework project using modern web technologies and the **Capaci
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/arkadiiK/movie-lib.git](https://github.com/arkadiiK/movie-lib.git)
+    git clone [https://github.com/arkadiiK/movie-lib.git]
     cd movie-library-app
     ```
 
