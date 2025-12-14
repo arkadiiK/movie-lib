@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.movielib",
+  "appName": "Movie Library",
+  "webDir": "dist", 
+  "bundledWebRuntime": false
+}

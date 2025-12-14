@@ -1,0 +1,25 @@
+node_modules/
+npm-debug.log
+
+dist/
+www/
+
+# ---SYSTEM---
+.DS_Store
+Thumbs.db
+
+# ---LOCAL---
+.env
+.env.local
+
+# --- ANDROID ---
+android/.gradle
+android/local.properties
+android/*/build
+android/.idea
+android/app/build
+android/app/build.gradle.kts
+android/captures
+.gradle
+
+*.apk

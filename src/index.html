@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk" mode="ios">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Movie Library</title>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css" />
+    
+    <style>
+        :root {
+            --ion-background-color: #000000;
+            --ion-background-color-rgb: 0,0,0;
+            
+            --ion-color-primary: #E50914;
+            --ion-color-primary-rgb: 229,9,20;
+            
+            --ion-card-background: #141414;
+            
+            --ion-text-color: #ffffff;
+        }
+
+        ion-card {
+            --background: var(--ion-card-background);
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(255, 255, 255, 0.05); 
+        }
+
+        ion-searchbar {
+            --height: 54px; 
+            padding-top: 10px;
+            padding-bottom: 15px;
+            padding-inline: 12px;
+
+            --background: #1f1f1f;
+            --color: white;
+            --icon-color: #aaaaaa;
+            --placeholder-color: #777777;
+            
+            --border-radius: 16px;
+            --box-shadow: 0 4px 15px rgba(0,0,0,0.5); 
+            
+            font-size: 1.1rem;
+        }
+
+        ion-toolbar {
+            --background: #000000;
+            --border-color: transparent;
+            color: white;
+        }
+
+        home-page, movie-details, wishlist-page {
+            display: block;
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <ion-app>
+        <ion-router use-hash="true">
+            <ion-route url="/" component="home-page"></ion-route>
+            <ion-route url="/wishlist" component="wishlist-page"></ion-route>
+            <ion-route url="/movie/:id" component="movie-details"></ion-route>
+        </ion-router>
+
+        <ion-router-outlet></ion-router-outlet>
+    </ion-app>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
