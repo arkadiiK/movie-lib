@@ -67,4 +67,4 @@ Developed as a coursework project using modern web technologies and the **Capaci
     ```
 
 ---
-*Developed by [Your Name]*
+*Developed by Arkadii Kyrylov*
